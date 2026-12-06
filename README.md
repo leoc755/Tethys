@@ -8,6 +8,7 @@ Tethys is a browser project made by me, written in C#, C++, and C.
 - *Right now, Luna does not render pages well, but you may contribute to the development of Luna!*
 
 ![Luna rendering http://nxhp.pages.dev](https://i.imgur.com/NJKQE3q.png)
+
 *Luna rendering http://nxhp.pages.dev*
 
 If you want to contribute, fork this project or make a pull request.
