@@ -7,6 +7,8 @@ Tethys is a browser project made by me, written in C#, C++, and C.
 - Includes both WebView2 and Luna (written in C++ and C). To render pages with Luna, append ```luna:``` to the URL, e.g. luna:http://nxhp.pages.dev.
 - *Right now, Luna does not render pages well, but you may contribute to the development of Luna!*
 
+![Luna rendering http://nxhp.pages.dev](https://i.imgur.com/NJKQE3q.png)
+
 If you want to contribute, fork this project or make a pull request.
 
 Email: [leoc755@proton.me](mailto:leoc755@proton.me)
