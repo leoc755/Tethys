@@ -12,7 +12,7 @@ Tethys is a browser project made by me, written in C#, C++, and C.
 
 If you want to contribute, fork this project or make a pull request.
 
-Report issues in the [Issues tab](issues).
+Report issues in the [Issues tab](/leoc755/Tethys/issues).
 
 Clone with: ```git clone https://github.com/leoc755/Tethys.git```
 
