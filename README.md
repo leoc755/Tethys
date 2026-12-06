@@ -1,4 +1,4 @@
-**Right now it is Windows-only! You may make versions for macOS and Linux**
+**Currently Windows-only. Ports to macOS and Linux are welcome**
 
 # **Tethys Browser**
 
@@ -8,10 +8,11 @@ Tethys is a browser project made by me, written in C#, C++, and C.
 - *Right now, Luna does not render pages well, but you may contribute to the development of Luna!*
 
 ![Luna rendering http://nxhp.pages.dev](https://i.imgur.com/NJKQE3q.png)
+*Luna rendering http://nxhp.pages.dev*
 
 If you want to contribute, fork this project or make a pull request.
 
-Email: [leoc755@proton.me](mailto:leoc755@proton.me)
+Report issues in the [Issues tab](issues).
 
 Clone with: ```git clone https://github.com/leoc755/Tethys.git```
 
