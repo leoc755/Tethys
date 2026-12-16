@@ -12,3 +12,8 @@
 - **Luna 27.4**: Add an engine for JavaScript using QuickJS
 ### Tethys Beta 8
 - Add auto-updater
+---
+**Tethys Browser by [leoc755](leoc755.github.io)**
+*2026 - present*
+
+Licensed under [GNU GPL v3](https://www.gnu.org/licenses/gpl-3.0.en.html)
